@@ -1,0 +1,1 @@
+The Product Lookup screen displays Product ID, Product Number, Product Name, and Product Price. This is where the employee can adjust prices.
