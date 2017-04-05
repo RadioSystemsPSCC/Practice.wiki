@@ -1,0 +1,1 @@
+The Select Customer screen displays customer contact information and allows the salesman to select the customer to perform a visit.
