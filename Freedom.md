@@ -1,0 +1,1 @@
+The Freedom screen is the section where the Client's Freedom product options are displayed.
