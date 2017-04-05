@@ -1,0 +1,1 @@
+The Safety screen is the section where the Client's Safety product options are displayed.
