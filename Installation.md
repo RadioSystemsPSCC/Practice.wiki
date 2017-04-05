@@ -1,1 +1,1 @@
-The Installation screen is the section where the Client signs the virtual contract, agreeing to terms.
+The Installation screen is the section where the Client's Installation costs and totals are displayed.
