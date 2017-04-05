@@ -1,0 +1,1 @@
+The contact screen is the section where the Client's information is retrieved, displayed, and modified.
