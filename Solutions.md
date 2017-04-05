@@ -1,0 +1,1 @@
+The Solutions screen is the section where the Client's totals are displayed and/or modified.
