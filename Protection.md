@@ -1,0 +1,1 @@
+The Protection screen is the section where the Client's Protection options are displayed.
