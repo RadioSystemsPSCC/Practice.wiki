@@ -1,0 +1,1 @@
+The Signature screen is the section where the Client signs the virtual contract, agreeing to the company's terms and conditions
