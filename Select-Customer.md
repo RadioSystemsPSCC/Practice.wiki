@@ -1,1 +1,1 @@
-The Select Customer screen displays customer contact information and allows the salesman to select the customer to perform a visit.
+![Select Customer Page](https://github.com/RadioSystemsPSCC/Practice/blob/master/Admin%20and%20Documentation/Select%20Customer.png)The Select Customer screen displays customer contact information and allows the salesman to select the customer to perform a visit.
