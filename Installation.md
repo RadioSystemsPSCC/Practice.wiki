@@ -1,1 +1,1 @@
-The Installation screen is the section where the Client's Installation costs and totals are displayed.
+![Client's Installation Totals](https://github.com/RadioSystemsPSCC/Practice/blob/master/Admin%20and%20Documentation/Installation.png)The Installation screen is the section where the Client's Installation costs and totals are displayed.
