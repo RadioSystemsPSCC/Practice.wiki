@@ -1,1 +1,1 @@
-The Solutions screen is the section where the Client's totals are displayed and/or modified.
+![Client's Solution Product Options](https://github.com/RadioSystemsPSCC/Practice/blob/master/Admin%20and%20Documentation/Solutions.png)The Solutions screen is the section where the Client's totals are displayed and/or modified.
