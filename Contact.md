@@ -1,2 +1,2 @@
-
+![Contact Information Screen](https://github.com/RadioSystemsPSCC/Practice/blob/master/Admin%20and%20Documentation/Contact.png)
 The contact screen is the section where the Client's contact and pet information is retrieved, displayed, and modified.
