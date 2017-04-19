@@ -1,1 +1,1 @@
-The Freedom screen is the section where the Client's Freedom product options are displayed.
+![Client's Freedom Product Options](https://github.com/RadioSystemsPSCC/Practice/blob/master/Admin%20and%20Documentation/Freedom.png)The Freedom screen is the section where the Client's Freedom product options are displayed.
