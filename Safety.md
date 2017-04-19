@@ -1,1 +1,1 @@
-The Safety screen is the section where the Client's Safety product options are displayed.
+![Client's Safety Product Options](https://github.com/RadioSystemsPSCC/Practice/blob/master/Admin%20and%20Documentation/Safety.png)The Safety screen is the section where the Client's Safety product options are displayed.
