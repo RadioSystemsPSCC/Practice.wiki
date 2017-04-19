@@ -1,1 +1,1 @@
-The Signature screen is the section where the Client signs the virtual contract, agreeing to the company's terms and conditions
+![Electronic Signature Page](https://github.com/RadioSystemsPSCC/Practice/blob/master/Admin%20and%20Documentation/Signature.png)The Signature screen is the section where the Client signs the virtual contract, agreeing to the company's terms and conditions
