@@ -1,1 +1,1 @@
-The Product Lookup screen displays Product ID, Product Number, Product Name, and Product Price. This is where the employee can adjust prices.
+![Product Lookup Page](https://github.com/RadioSystemsPSCC/Practice/blob/master/Admin%20and%20Documentation/Product%20Lookup.png)The Product Lookup screen displays Product ID, Product Number, Product Name, and Product Price. This is where the employee can adjust prices.
