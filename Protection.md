@@ -1,1 +1,1 @@
-The Protection screen is the section where the Client's Protection options are displayed.
+![Client's Protection Product Options](https://github.com/RadioSystemsPSCC/Practice/blob/master/Admin%20and%20Documentation/Protection.png)The Protection screen is the section where the Client's Protection options are displayed.
